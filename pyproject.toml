@@ -5,6 +5,11 @@ description = "Python implementation of SysMLv2 REST API Services using Flask-RE
 authors = ["Jon Fox <jon.fox@drfox.com>"]
 readme = "README.md"
 package-mode = false
+license = "MPL-2.0"
+classifiers = [
+    "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+    "Programming Language :: Python :: 3",
+]
 
 [tool.poetry.dependencies]
 python = "^3.10"
